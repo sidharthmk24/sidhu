@@ -1,0 +1,77 @@
+.work-nav .app-nav__link { overflow: hidden; }
+.work-nav .app-nav__link span {
+  display: block;
+  position: relative;
+  transition: transform .4s cubic-bezier(.22, .7, .18, 1);
+}
+.work-nav .app-nav__link span::after {
+  content: attr(data-label);
+  position: absolute;
+  inset: 100% 0 auto;
+}
+.work-nav .app-nav__link:hover span { transform: translateY(-100%); }
+.work-nav .app-nav__sign-in:hover, .work-footer a:hover { text-decoration: underline; }
+.work-nav .view-switch {
+  background: transparent;
+  cursor: pointer;
+  width: 9.75rem;
+  transition: transform .25s ease;
+}
+.work-nav .view-switch:active { transform: scale(.95); }
+.view-switch svg g {
+  transform-origin: center;
+  transition: transform .5s cubic-bezier(.2,.75,.2,1), opacity .3s;
+}
+.view-switch[aria-pressed="false"] g:last-child,
+.view-switch[aria-pressed="true"] g:first-child {
+  transform: scale(.35) rotate(-90deg);
+  opacity: 0;
+}
+@media (max-width: 490px) {
+  .work-nav .view-switch { width: 8.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-nav .app-nav__link span, .view-switch svg g { transition: none; }
+}
+.work-page {
+  width: min(calc(100% - 2 * var(--layout-margin)), var(--layout-content));
+  min-height: 75svh;
+  margin: 0 auto;
+  padding-top: clamp(7.5rem, 13vw, 11rem);
+  padding-bottom: clamp(4rem, 8vw, 8rem);
+}
+.work-heading { margin-bottom: 2.6rem; }
+.work-heading h1 {
+  font-size: clamp(4rem, 8vw, 7.5rem);
+  line-height: 0.92;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  margin: 0.45rem 0 0.7rem;
+}
+.work-heading p, .work-heading a { color: var(--fg-muted); }
+.work-heading a { text-decoration: underline; text-underline-offset: 0.18em; }
+.work-story h2 { margin: 0 0 0.4rem; font-size: 1.4rem; font-weight: 600; }
+.work-story p { margin: 0; line-height: 1.5; }
+.work-case {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 6rem);
+}
+.work-case figure { margin: 0; }
+.work-case img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); }
+.work-story { display: grid; gap: 2rem; }
+.work-story p { max-width: 45ch; font-weight: 500; }
+.work-footer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem var(--layout-margin);
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: var(--inverse-fg);
+  background: var(--inverse-bg);
+}
+@media (max-width: 720px) {
+  .work-case { grid-template-columns: minmax(0, 1fr); }
+}

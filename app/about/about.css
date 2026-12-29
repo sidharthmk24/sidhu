@@ -1,0 +1,259 @@
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.about-story) { scroll-behavior: smooth; }
+}
+.about-story {
+  --paper: #fff;
+  --accent: #ca421b;
+  --ink: #161412;
+  --line: color-mix(in srgb, var(--ink) 34%, transparent);
+  background: var(--paper);
+  color: var(--ink);
+  isolation: isolate;
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.33vw, 23px);
+  letter-spacing: -.025em;
+  line-height: 1.25;
+  overflow: clip;
+}
+[data-theme="dark"] .about-story {
+  --paper: #000;
+  --accent: #ff895d;
+  --ink: #fff9f4;
+}
+.about-story :is(h1,h2,h3,p,dl,dd) { margin: 0; }
+.about-story a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.about-nav, .about-nav nav, .contact-line, .about-contact footer, .practice h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.about-nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 3;
+  padding: max(14px, env(safe-area-inset-top)) 2vw;
+  color: white;
+  mix-blend-mode: difference;
+  font-size: clamp(15px, 1.25vw, 22px);
+  font-weight: 500;
+}
+.about-brand { font-weight: 650; letter-spacing: -.045em; font-size: 1.35em; }
+.about-nav nav { gap: clamp(16px, 2.3vw, 50px); }
+.about-nav .theme-toggle {
+  width: clamp(36px, 3vw, 48px);
+  background: transparent;
+  border-color: #ffffff60;
+  color: white;
+}
+.about-opening { height: 115svh; }
+.opening-stage, .photo-window {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.opening-stage { display: grid; align-items: center; }
+.opening-stage h1 {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 3.5vw 12vh;
+  font-size: 7.5vw;
+  letter-spacing: -.073em;
+  line-height: .94;
+  font-weight: 510;
+}
+.seated {
+  position: absolute;
+  top: 51%;
+  left: 47.3%;
+  transform: translate(-50%, -50%);
+  width: min(74svh, 39vw);
+}
+.seated::before {
+  content: "";
+  position: absolute;
+  inset: 89% -9% -5% -3%;
+  background: radial-gradient(ellipse, #391b074a, transparent 66%);
+  z-index: -1;
+}
+[data-theme="dark"] .seated::before { background: radial-gradient(ellipse, #ffa77630, transparent 66%); }
+.seated img { display: block; width: 100%; height: auto; }
+[data-theme="dark"] .seated img { filter: drop-shadow(0 0 5vw #ee976223); }
+.watch {
+  position: absolute;
+  pointer-events: auto;
+  bottom: max(4svh, 20px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: .65em;
+  align-items: center;
+  font-size: .92em;
+  white-space: nowrap;
+}
+.watch span { font-size: 1.5em; }
+.photo-window { visibility: hidden; }
+.portrait {
+  position: absolute;
+  width: 1672px;
+  height: 941px;
+  transform-origin: 0 0;
+}
+.portrait::before {
+  content: "";
+  position: absolute;
+  inset: -8% 50% 0 0;
+  background: radial-gradient(ellipse at 80% 54%, #e59851, #88431f 50%, #311b17 88%);
+}
+[data-theme="dark"] .portrait::before {
+  background: radial-gradient(ellipse at 80% 54%, #a95424, #412014 55%, #110e0e 90%);
+}
+.portrait img { position: relative; width: 100%; height: 100%; clip-path: inset(0 50% 0 0); }
+.portrait-cloud {
+  position: absolute;
+  inset: 0 0 0 50%;
+  background: url("/about/toon-portrait.webp") right center / auto 100%;
+  mask-image: linear-gradient(to right, black, transparent 47%);
+}
+.portrait-cloud.is-painted { background: none; mask-image: none; }
+.portrait-cloud canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.about-copy, .about-contact { position: relative; }
+.about-copy {
+  padding: 0 4vw 68svh 50vw;
+}
+.photo-window::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: var(--fade);
+  background: linear-gradient(90deg, transparent 47%, var(--paper) 62%);
+}
+.about-story::after {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0 0 auto 55%;
+  height: clamp(68px, 6vw, 92px);
+  background: linear-gradient(var(--paper) 56%, transparent);
+  mask-image: linear-gradient(to right, transparent 26%, black 48%);
+}
+.introduction {
+  min-height: 100svh;
+  padding-block: 14svh 9svh;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: end;
+}
+.about-story h2 {
+  color: var(--accent);
+  font-size: min(10vw, 18svh);
+  font-weight: 515;
+  letter-spacing: -.075em;
+  line-height: .88;
+  text-align: right;
+  text-shadow: 0 .03em .28em color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.introduction p { width: min(32ch, 85%); margin: 2.3em 3vw 0 0; text-wrap: pretty; }
+.practice {
+  padding: 15svh 0 19svh 10vw;
+  min-height: 84svh;
+}
+.practice h3 { border-top: 1px solid var(--line); padding-top: .65em; font-weight: 500; font-size: 1em; }
+.practice dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.5em 2em;
+  margin-top: 4em;
+}
+.practice dt { font-size: 2.55vw; color: var(--accent); letter-spacing: -.05em; margin-bottom: .45em; }
+.practice dd { text-wrap: pretty; }
+.about-contact {
+  min-height: 100svh;
+  padding: max(78px, 10svh) 0 4svh;
+  display: grid;
+  align-content: center;
+}
+.contact-inner { width: min(50vw, 90svh, 1000px); margin: auto; }
+.contact-line, .about-contact footer { font-size: .85em; font-weight: 500; }
+.india-time::before {
+  content: "";
+  display: inline-block;
+  width: .58em;
+  height: .58em;
+  background: #ea4727;
+  border-radius: 50%;
+  margin-right: .5em;
+}
+.eyes {
+  position: relative;
+  aspect-ratio: 3.95;
+  margin: .75em auto 3svh;
+  outline: 1px solid var(--line);
+}
+.eyes i { position: absolute; width: 13px; height: 13px; background: linear-gradient(currentColor 0 0) center / 1px 100% no-repeat, linear-gradient(currentColor 0 0) center / 100% 1px no-repeat; }
+.eyes i:nth-child(odd) { left: -6px; }
+.eyes i:nth-child(even) { right: -6px; }
+.eyes i:nth-child(-n+2) { top: -6px; }
+.eyes i:nth-child(n+3) { bottom: -6px; }
+.about-contact h2 { font-size: min(7.9vw, 12svh, 150px); text-align: center; }
+.about-contact form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 2.4svh 1em;
+  margin: 3svh auto;
+}
+.about-contact :is(input,textarea,button) {
+  min-width: 0;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: .8em 0;
+}
+.about-contact input { border-bottom: 1px solid var(--line); }
+.about-contact :is(input,textarea)::placeholder { color: inherit; opacity: .75; }
+.about-contact textarea {
+  grid-column: 1/-1;
+  resize: vertical;
+  border: 1px solid var(--line);
+  padding: .85em;
+  min-height: max(90px, 13svh);
+}
+.about-contact button {
+  grid-column: 1/-1;
+  cursor: pointer;
+  background: var(--ink);
+  color: var(--paper);
+  min-height: 48px;
+}
+.about-contact button:hover { background: var(--accent); }
+.about-contact button span { margin-left: .5em; }
+@media (max-aspect-ratio: 1/1), (max-width: 720px) {
+  .about-nav { padding-inline: 4vw; color: var(--ink); background: var(--paper); mix-blend-mode: normal; }
+  .about-nav .theme-toggle { color: inherit; border-color: var(--line); }
+  .about-story::after { display: none; }
+  .about-nav nav { gap: 3vw; }
+  .about-brand { font-size: 1.13em; }
+  .opening-stage h1 { align-self: start; display: grid; padding: 13svh 5vw 0; font-size: min(17vw, 11svh); }
+  .opening-stage h1 span:last-child { justify-self: end; }
+  .seated { width: min(94vw, 58svh); top: 62%; left: 50%; }
+  .photo-window::after {
+    background: linear-gradient(transparent min(39svh,90vw), var(--paper) min(57svh,128vw));
+  }
+  .about-copy { padding: 0 6vw 70svh; }
+  .introduction { padding-top: 51svh; padding-bottom: 7svh; }
+  .introduction h2 { font-size: min(19vw, 12svh); }
+  .introduction p { width: min(100%, 35ch); margin: 1.5em 0 0; }
+  .practice { padding: 12svh 0 10svh; }
+  .practice dl { margin-top: 2em; gap: 2em 1em; }
+  .practice dt { font-size: clamp(20px, 5.55vw, 35px); }
+  .about-copy {
+    background: linear-gradient(transparent 43svh, var(--paper) 54svh, var(--paper) calc(100% - 65svh), transparent calc(100% - 40svh));
+  }
+  .contact-inner { width: min(88vw, 72svh); }
+  .about-contact h2 { font-size: min(15vw, 12svh); }
+  .about-contact form { grid-template-columns: 1fr; font-size: 16px; }
+}

@@ -1,0 +1,37 @@
+.shortcut[data-v-d0b20763] {
+  z-index: 2;
+  mix-blend-mode: difference;
+  height: 100svh;
+  color: var(--on-fg);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.shortcut__ride[data-v-d0b20763] {
+  will-change: transform;
+  flex: none;
+}
+
+.shortcut__title[data-v-d0b20763] {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--font-size-h1);
+  line-height: var(--leading-h1);
+}
+@media (width<=1024px) {
+  .shortcut__title[data-v-d0b20763] {
+    font-size: var(--font-size-tablet-h1);
+  }
+}
+@media (width<=640px) {
+  .shortcut__title[data-v-d0b20763] {
+    font-size: var(--font-size-mobile-h1);
+  }
+}
+
+.shortcut__title[data-v-d0b20763] {
+  white-space: nowrap;
+}

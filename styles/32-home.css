@@ -1,0 +1,42 @@
+.home[data-v-444af203] {
+  overflow-x: clip;
+}
+
+.story[data-v-444af203] {
+  position: relative;
+}
+
+.story__mark[data-v-444af203] {
+  top: calc(var(--library)*100svh);
+  position: absolute;
+  left: 0;
+}
+
+.story__room[data-v-444af203] {
+  height: calc(var(--pinned)*100svh);
+}
+
+.story__stage[data-v-444af203] {
+  background: var(--bg);
+  width: 100%;
+  display: grid;
+  position: sticky;
+  top: 0;
+  transform: translate(0);
+}
+
+.story__stage[data-v-444af203]>* {
+  grid-area: 1/1;
+}
+
+.story__stage[data-v-444af203]>:nth-child(n+3) {
+  visibility: hidden;
+}
+
+.story__stage.is-told>section[data-v-444af203] {
+  pointer-events: none;
+}
+
+.story__stage.is-told>section.is-on[data-v-444af203] {
+  pointer-events: auto;
+}

@@ -1,0 +1,141 @@
+{
+  "globals": {
+    "importMap": "{\"imports\":{\"#entry\":\"/_nuxt/DvlB7Sp6.js\"}}",
+    "startup": "if(location.pathname===\"/\"){matchMedia('(pointer: fine)').matches&&document.documentElement.classList.add('has-ruler');history.scrollRestoration='manual';addEventListener('pagehide',function(){history.scrollRestoration='manual'});if(location.hash){document.documentElement.dataset.place=location.hash;history.replaceState(history.state,'',location.pathname+location.search)};document.addEventListener(\"click\",function(event){const a=event.target.closest?.('a[href^=\"/work\"],a[href^=\"/about\"]');if(a)event.stopImmediatePropagation()},true)}",
+    "tokens": ":root{--bg:#f5f5f7;--bg-rgb:245,245,247;--fg:#1d1d1f;--fg-rgb:29,29,31;--on-fg:#ffffff;--on-fg-rgb:255,255,255;--on-media:var(--bg);--glass:rgba(255, 255, 255, 0.5);--glass-rgb:255,255,255;--hairline:rgba(29, 29, 31, 0.1);--hairline-rgb:29,29,31;--logo:#000000;--logo-rgb:0,0,0;--fg-muted:#6e6e73;--fg-muted-rgb:110,110,115;--fg-secondary:rgba(29, 29, 31, 0.8);--fg-secondary-rgb:29,29,31;--border:#e5e5ea;--border-rgb:229,229,234;--track:#ededf0;--track-rgb:237,237,240;--field:#f0f0f2;--field-rgb:240,240,242;--tick:#d9d9d9;--tick-rgb:217,217,217;--scrim:rgba(0, 0, 0, 0.2);--scrim-rgb:0,0,0;--stage:#000000;--stage-rgb:0,0,0;--inverse-bg:#000000;--inverse-bg-rgb:0,0,0;--inverse-fg:var(--bg);--inverse-muted:#98989d;--inverse-muted-rgb:152,152,157;--inverse-border:#2c2c2e;--inverse-border-rgb:44,44,46}",
+    "noscript": "<style>.app-loader{display:none}[data-reveal]{visibility:visible}.story__room{height:0!important}.story__stage{position:relative!important;transform:none!important}</style>"
+  },
+  "pages": {
+    "home": {
+      "title": "Sidharth — Creative Developer",
+      "meta": [
+        {
+          "name": "theme-color",
+          "content": "#f5f5f7"
+        },
+        {
+          "name": "color-scheme",
+          "content": "light"
+        },
+        {
+          "name": "format-detection",
+          "content": "telephone=no"
+        },
+        {
+          "name": "google",
+          "content": "notranslate"
+        },
+        {
+          "name": "application-name",
+          "content": "Sidharth"
+        },
+        {
+          "name": "apple-mobile-web-app-title",
+          "content": "Sidharth"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Sidharth"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "description",
+          "content": "A creative developer’s portfolio of web experiences, interface design, and experiments in motion."
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large"
+        },
+        {
+          "property": "og:title",
+          "content": "Sidharth — Creative Developer"
+        },
+        {
+          "property": "og:description",
+          "content": "A creative developer’s portfolio of web experiences, interface design, and experiments in motion."
+        },
+        {
+          "property": "og:image",
+          "content": "/og-image.png"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "630"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Artwork from three sample projects"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Sidharth — Creative Developer"
+        },
+        {
+          "name": "twitter:description",
+          "content": "A creative developer’s portfolio of web experiences, interface design, and experiments in motion."
+        },
+        {
+          "name": "twitter:image",
+          "content": "/twitter-image.png"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Artwork from three sample projects"
+        }
+      ],
+      "links": [
+        {
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png"
+        },
+        {
+          "rel": "icon",
+          "type": "image/png",
+          "href": "/portfolio/mark.png"
+        }
+      ],
+      "scripts": [
+        {
+          "attrs": {
+            "type": "module"
+          },
+          "content": "let s=0;const go=()=>{if(s)return;s=1;{const f=document.createElement('style');f.textContent=\"@font-face{font-family:Inter Tight;src:local(Inter Tight Variable),url(/fonts/InterTight-Variable.woff2)format(\\\"woff2\\\");font-display:swap;font-weight:100 900;font-style:normal}\";document.head.append(f)}for(const i of document.querySelectorAll('img[data-src]')){i.src=i.dataset.src;i.removeAttribute('data-src')}for(const b of document.querySelectorAll('[data-bg]')){b.style.backgroundImage='url('+b.dataset.bg+')';b.removeAttribute('data-bg')}for(const h of [{\"rel\":\"preload\",\"as\":\"fetch\",\"href\":\"/_payload.json?_b=portfolio-v1\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/DvlB7Sp6.js\"},{\"rel\":\"preload\",\"as\":\"font\",\"href\":\"/fonts/InterTight-Variable.woff2\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/O1SVVnHy.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/BkCpsaxO.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/CeRC1V7Q.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/DNDwzQ6k.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/auDzjcX3.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/maker.worker-BEm4Ac2Z.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/DQQoFbHY.js\"},{\"rel\":\"modulepreload\",\"as\":\"script\",\"href\":\"/_nuxt/DQvQlzAP.js\"},{\"rel\":\"prefetch\",\"as\":\"image\",\"href\":\"/portfolio/mark.png\"},{\"rel\":\"prefetch\",\"as\":\"image\",\"href\":\"/portfolio/mark-light.png\"},{\"rel\":\"prefetch\",\"as\":\"image\",\"href\":\"/portfolio/name.png\"},{\"rel\":\"prefetch\",\"as\":\"image\",\"href\":\"/portfolio/name-light.png\"},{\"rel\":\"prefetch\",\"as\":\"style\",\"href\":\"/_nuxt/AppConsent.DwT96FhI.css\"},{\"rel\":\"prefetch\",\"as\":\"script\",\"href\":\"/_nuxt/C3Dzj6vM.js\"},{\"rel\":\"prefetch\",\"as\":\"script\",\"href\":\"/_nuxt/DXTYc6wn.js\"},{\"rel\":\"manifest\",\"href\":\"/site.webmanifest\"}]){const l=document.createElement('link');l.rel=h.rel;if(h.as)l.as=h.as;l.href=h.href;if(h.rel!=='manifest'&&h.as!=='image')l.crossOrigin='';document.head.append(l)}import('/_nuxt/DvlB7Sp6.js')};new PerformanceObserver((l,o)=>{if(l.getEntriesByName('first-contentful-paint').length){o.disconnect();setTimeout(go)}}).observe({type:'paint',buffered:true});setTimeout(go,1500)"
+        }
+      ],
+      "fragments": [
+        "00-page-start.html",
+        "01-hero.html",
+        "02-library.html",
+        "03-categories.html",
+        "04-shortcut.html",
+        "05-customization.html",
+        "06-distortion.html",
+        "07-agents.html",
+        "08-devices.html",
+        "09-export.html",
+        "11-start.html",
+        "12-app-footer.html",
+        "13-runtime-data.html"
+      ]
+    }
+  }
+}

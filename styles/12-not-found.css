@@ -1,0 +1,92 @@
+.not-found[data-v-09908026] {
+  --words-gap: var(--space-40);
+  --film-gap: var(--space-36);
+  min-height: 100svh;
+  padding-top: calc(var(--space-20) + var(--size-nav));
+  flex-direction: column;
+  display: flex;
+}
+@media (width<=1024px) {
+  .not-found[data-v-09908026] {
+    --words-gap: var(--space-32);
+    --film-gap: var(--space-64);
+  }
+}
+@media (width<=640px) and (aspect-ratio<=1) {
+  .not-found[data-v-09908026] {
+    --words-gap: 1.5rem;
+    --film-gap: var(--space-36);
+    padding-top: calc(var(--space-16) + var(--size-nav));
+  }
+}
+
+.not-found__body[data-v-09908026] {
+  width: 100%;
+  padding: var(--space-32) 0;
+  margin: auto 0;
+}
+
+.not-found__words[data-v-09908026] {
+  align-items: center;
+  gap: var(--words-gap);
+  padding: 0 var(--layout-margin);
+  text-align: center;
+  flex-direction: column;
+  display: flex;
+}
+
+.not-found__title[data-v-09908026] {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--font-size-h1);
+  line-height: var(--leading-h1);
+}
+@media (width<=1024px) {
+  .not-found__title[data-v-09908026] {
+    font-size: var(--font-size-tablet-h1);
+  }
+}
+@media (width<=640px) {
+  .not-found__title[data-v-09908026] {
+    font-size: var(--font-size-mobile-h1);
+  }
+}
+
+.not-found__title[data-v-09908026] {
+  color: var(--fg);
+  margin: 0;
+  line-height: 1;
+}
+
+.not-found__quiet[data-v-09908026] {
+  color: var(--fg-muted);
+}
+
+.not-found__text[data-v-09908026] {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--font-size-paragraph);
+  line-height: var(--leading-paragraph);
+  color: var(--fg);
+  margin: 0;
+}
+@media (aspect-ratio>1),(width>640px) {
+  .not-found__break[data-v-09908026] {
+    display: none;
+  }
+}
+
+.not-found__actions[data-v-09908026] {
+  gap: var(--space-12);
+  display: flex;
+}
+@media (width<=640px) and (aspect-ratio<=1) {
+  .not-found__actions[data-v-09908026] {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.not-found__film[data-v-09908026] {
+  margin-top: var(--film-gap);
+}

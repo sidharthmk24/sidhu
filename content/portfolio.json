@@ -1,0 +1,74 @@
+{
+  "name": "Sidharth",
+  "email": "hello@example.com",
+  "role": "Creative developer",
+  "description": "A creative developer’s portfolio of web experiences, interface design, and experiments in motion.",
+  "projects": [
+    {
+      "slug": "forma",
+      "name": "Studio",
+      "kind": "E-commerce concept",
+      "image": "/work/forma.webp",
+      "alt": "Studio lighting shop, orange desk lamp, product catalog and packaging",
+      "summary": "An online lighting shop that lets shoppers compare fixtures by room, material, and the kind of light they cast.",
+      "approach": "The concept pairs large product details with a compact comparison flow. A single product model supplies the catalog, detail view, and filters.",
+      "focus": "Product discovery, responsive photography, accessible filters",
+      "tools": "Next.js, TypeScript, Tailwind CSS"
+    },
+    {
+      "slug": "waypoint",
+      "name": "Waypoint",
+      "kind": "Mapping concept",
+      "image": "/work/waypoint.webp",
+      "alt": "Waypoint trail planner, alpine hiking routes and a phone showing the map",
+      "summary": "A trail-planning interface that brings route difficulty, distance, and useful landmarks into one view.",
+      "approach": "The map and results list share a selection. A compact map preview gives people enough detail to compare a route before committing to it.",
+      "focus": "Map navigation, location search, mobile layouts",
+      "tools": "React, TypeScript, MapLibre"
+    },
+    {
+      "slug": "afterimage",
+      "name": "Afterimage",
+      "kind": "Music concept",
+      "image": "/work/afterimage.webp",
+      "alt": "Afterimage record label, a vinyl release and a pink concert stage",
+      "summary": "A release site for a fictional record label, with a catalog built around cover artwork and short audio previews.",
+      "approach": "The visual identity pairs oversized artwork with a discreet playback bar. The catalog stays usable while a track preview keeps playing.",
+      "focus": "Art direction, media playback, motion and reduced-motion states",
+      "tools": "Next.js, Web Audio API, CSS"
+    },
+    {
+      "slug": "modular",
+      "name": "Modular",
+      "kind": "Design system concept",
+      "image": "/work/modular.webp",
+      "alt": "Modular component library, green glass blocks and interface examples",
+      "summary": "A component library with patterns for data-heavy interfaces and examples that show how the parts fit together.",
+      "approach": "Shared tokens link color, type, and spacing to components. Documented states show loading, keyboard focus, errors, and empty results.",
+      "focus": "Design tokens, accessibility, component documentation",
+      "tools": "React, Storybook, TypeScript"
+    },
+    {
+      "slug": "fold",
+      "name": "Fold",
+      "kind": "Editorial web concept",
+      "image": "/work/fold.webp",
+      "alt": "Fold architecture archive, a sculptural building and editorial layouts",
+      "summary": "A project archive for a fictional architecture studio, organized by material, scale, and location.",
+      "approach": "An editorial grid gives drawings and photographs room to breathe. A consistent project template makes different building types easy to compare.",
+      "focus": "Editorial layout, project taxonomy, image loading",
+      "tools": "Next.js, MDX, Tailwind CSS"
+    },
+    {
+      "slug": "fieldnotes",
+      "name": "Fieldnotes",
+      "kind": "Reference app concept",
+      "image": "/work/fieldnotes.webp",
+      "alt": "Fieldnotes botanical journal, red poppy and mobile specimen record",
+      "summary": "A pocket reference for collecting plant observations and browsing them by season.",
+      "approach": "The visual design takes cues from specimen cards. A short capture flow starts with a photograph, then adds optional details when the reader has time.",
+      "focus": "Mobile capture, tagging, lightweight search",
+      "tools": "React, TypeScript, IndexedDB"
+    }
+  ]
+}

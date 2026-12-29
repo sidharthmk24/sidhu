@@ -1,0 +1,14 @@
+.text-roll[data-v-c2ca0c33] {
+  clip-path: inset(-.15em -100vw -.2em);
+  justify-items: start;
+  display: inline-grid;
+}
+
+.text-roll__line[data-v-c2ca0c33] {
+  white-space: pre;
+  grid-area: 1/1;
+}
+
+.text-roll__char[data-v-c2ca0c33] {
+  display: inline-block;
+}

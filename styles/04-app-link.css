@@ -1,0 +1,92 @@
+:where(button.app-link[data-v-50f980ac]) {
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+}
+
+.app-link[data-v-50f980ac] {
+  white-space: nowrap;
+  display: inline-flex;
+}
+
+.app-link[data-v-50f980ac]:focus-visible {
+  outline-offset: .25rem;
+  outline: 2px solid;
+}
+
+.app-link__words[data-v-50f980ac] {
+  display: inline-block;
+  position: relative;
+}
+
+.app-link__words.is-set .app-link__text[data-v-50f980ac] {
+  color: #0000;
+}
+
+.app-link__lines[data-v-50f980ac] {
+  visibility: hidden;
+  clip-path: inset(-.15em -.15em -.2em);
+  position: absolute;
+  inset: 0;
+}
+
+.app-link__words.is-set .app-link__lines[data-v-50f980ac] {
+  visibility: inherit;
+}
+
+.app-link__line[data-v-50f980ac] {
+  position: absolute;
+  inset: 0;
+}
+
+.app-link__char[data-v-50f980ac] {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.app-link__char[data-v-50f980ac]:before {
+  content: attr(data-char);
+}
+
+.app-link__label[data-v-50f980ac] {
+  display: inline-block;
+  position: relative;
+}
+
+.app-link__label--line[data-v-50f980ac] {
+  --from: 0;
+  --to: 1;
+}
+
+.app-link__label--line[data-v-50f980ac]:after {
+  content: "";
+  height: var(--border-hairline);
+  clip-path: inset(0 calc((1 - var(--to))*100%) 0 calc(var(--from)*100%));
+  background-image: linear-gradient(90deg,currentColor 50%,#0000 50%);
+  background-size: .375rem 100%;
+  position: absolute;
+  bottom: -.125rem;
+  left: 0;
+  right: 0;
+}
+
+.app-link__slot[data-v-50f980ac] {
+  margin-right: var(--space-6);
+  align-items: center;
+  display: flex;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  overflow: clip;
+}
+
+.app-link__arrow[data-v-50f980ac] {
+  opacity: 0;
+  display: inline-block;
+  transform: translate(-100%);
+}

@@ -1,0 +1,32 @@
+.price-roll[data-v-204c423f] {
+  font-variant-numeric: tabular-nums;
+  align-items: flex-start;
+  line-height: 1;
+  display: inline-flex;
+}
+
+.price-roll__prefix[data-v-204c423f] {
+  height: 1em;
+}
+
+.price-roll__figure[data-v-204c423f] {
+  height: 1em;
+  line-height: 1;
+  display: inline-block;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(#0000,#000 12% 88%,#0000);
+  mask-image: linear-gradient(#0000,#000 12% 88%,#0000);
+}
+
+.price-roll__figure.is-gone[data-v-204c423f] {
+  width: 0;
+}
+
+.price-roll__strip[data-v-204c423f] {
+  flex-direction: column;
+  display: flex;
+}
+
+.price-roll__digit[data-v-204c423f] {
+  height: 1em;
+}

@@ -1,0 +1,116 @@
+.start[data-v-edc3f623] {
+  height: 100svh;
+  min-height: 35rem;
+  margin-top: 2rem;
+  position: relative;
+}
+
+.start__content[data-v-edc3f623] {
+  height: 100%;
+  padding: 0 var(--layout-margin);
+  pointer-events: none;
+  justify-content: center;
+  gap: 3.25rem;
+  position: relative;
+}
+
+.start__content[data-v-edc3f623],.start__words[data-v-edc3f623] {
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+}
+
+.start__words[data-v-edc3f623] {
+  gap: 2.5rem;
+}
+
+.start__title[data-v-edc3f623] {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--font-size-h1);
+  line-height: var(--leading-h1);
+}
+@media (width<=1024px) {
+  .start__title[data-v-edc3f623] {
+    font-size: var(--font-size-tablet-h1);
+  }
+}
+@media (width<=640px) {
+  .start__title[data-v-edc3f623] {
+    font-size: var(--font-size-mobile-h1);
+  }
+}
+
+.start__title[data-v-edc3f623] {
+  color: var(--on-media);
+  mix-blend-mode: difference;
+  text-align: center;
+  width: min(48.125rem,100%);
+  margin: 0;
+}
+
+.start__bracket[data-v-edc3f623] {
+  white-space: nowrap;
+}
+
+.start__marquee[data-v-edc3f623] {
+  clip-path: inset(-.5em 0);
+  display: inline-block;
+  position: relative;
+}
+
+.start__marquee-size[data-v-edc3f623] {
+  visibility: hidden;
+}
+
+.start__marquee-copy[data-v-edc3f623]:before,.start__marquee-size[data-v-edc3f623]:before {
+  content: attr(data-word);
+}
+
+.start__marquee-track[data-v-edc3f623] {
+  white-space: nowrap;
+  will-change: transform;
+  animation: 3s linear infinite start-marquee-edc3f623;
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+@media (prefers-reduced-motion:reduce) {
+  .start__marquee-track[data-v-edc3f623] {
+    animation: none;
+  }
+}
+
+.start__marquee-word[data-v-edc3f623] {
+  padding-right: .25em;
+}
+@keyframes start-marquee-edc3f623 {
+  to {
+    transform: translate(-50%);
+  }
+}
+
+.start__text[data-v-edc3f623] {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--font-size-paragraph);
+  line-height: var(--leading-paragraph);
+  width: min(25.4375rem,100%);
+  color: var(--fg);
+  text-align: center;
+  margin: 0;
+}
+
+.start__actions[data-v-edc3f623] {
+  pointer-events: auto;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: .75rem;
+  display: grid;
+}
+@media (width<=460px) {
+  .start__actions[data-v-edc3f623] {
+    grid-auto-flow: row;
+  }
+}

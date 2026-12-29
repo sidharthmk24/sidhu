@@ -1,0 +1,14 @@
+.legal-text__strong[data-v-c93cca15] {
+  font-weight: 600;
+}
+
+.legal-text__link[data-v-c93cca15] {
+  color: inherit;
+  text-underline-position: from-font;
+  text-decoration: underline;
+}
+
+.legal-text__link[data-v-c93cca15]:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: .125rem;
+}

@@ -1,0 +1,17 @@
+.story-scene[data-v-aafda1ff] {
+  z-index: -1;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  display: block;
+  position: fixed;
+  inset: 0;
+}
+
+.story-scene[hidden][data-v-aafda1ff] {
+  display: none;
+}
+
+.story-scene[data-v-aafda1ff]:not(.is-drawn) {
+  visibility: hidden;
+}
